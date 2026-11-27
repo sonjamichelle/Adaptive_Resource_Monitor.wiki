@@ -13,3 +13,4 @@
 [Glossary](./Glossary) · [Page index](./Wiki-Index)
 
 [Downloads](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/releases/tag/v0.8.6.4_beta) · [Issues](https://github.com/sonjamichelle/Adaptive_Resource_Monitor/issues)
+- [Donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=SWTCLV72MYG3U)

@@ -17,3 +17,7 @@ Start with the symptom that matches your case. Keep originals of any logs or scr
 - [Reporting Issues](./Reporting-Issues)
 
 [Public issue tracker](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/issues) · [Support guide](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/src/branch/main/SUPPORT.md) · [Private security reporting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/src/branch/main/SECURITY.md#report-a-security-issue)
+
+## Donationware
+
+[Voluntary PayPal donations](https://www.paypal.com/donate/?hosted_button_id=SWTCLV72MYG3U) help support development. Everyone has the same public support channels. Donations do not confer priority, guaranteed fixes or deadlines.

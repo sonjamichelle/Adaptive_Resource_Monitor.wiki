@@ -30,3 +30,7 @@ Adaptive Resource Monitor (ARM) is a lightweight, source-available monitoring ap
 The Windows desktop client and Linux SSH collection are available now. [Development Roadmap](./Development-Roadmap) identifies planned and conditional platforms and features.
 
 GitHub is the public point of entry for issues, contributions and mirrored downloads. Development, signing and update publication continue in Gitea. [Downloads on GitHub](https://github.com/sonjamichelle/Adaptive_Resource_Monitor/releases) · [Authoritative Gitea releases](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/releases)
+
+## Donationware
+
+ARM is Donationware. [Donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=SWTCLV72MYG3U) if you would like to help support continued development. Everyone receives the same software, functionality and public updates under the applicable license.

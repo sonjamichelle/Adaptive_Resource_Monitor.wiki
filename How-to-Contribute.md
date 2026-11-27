@@ -9,3 +9,7 @@ Private modification and direct contribution are described in [LICENSE.md](https
 ---
 
 [Previous · Third-Party Licenses](./Third-Party-Licenses) · [Next · Derivative Distribution Permission](./Derivative-Distribution-Permission)
+
+## Donationware
+
+[Voluntary donations](https://www.paypal.com/donate/?hosted_button_id=SWTCLV72MYG3U) help support Design Creations development. Donations do not influence contribution review, prioritize feature requests or change the applicable software license.
