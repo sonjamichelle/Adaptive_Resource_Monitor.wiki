@@ -10,3 +10,7 @@ The Windows client is distributed under DC-ANCSA v1.0. This section covers the g
 ## Donationware
 
 ARM is distributed as Donationware under DC-ANCSA v1.0. [Donations through PayPal](https://www.paypal.com/donate/?hosted_button_id=SWTCLV72MYG3U) are voluntary and confer no commercial rights, derivative distribution permission, development priority, priority support, expedited fixes or guaranteed timelines.
+
+Starting with v0.8.7.4_beta, **About > Donate** opens the same PayPal page in your default browser. The **Distribution model** row describes Donationware separately from the software license.
+
+[View the production About tab](https://github.com/sonjamichelle/Adaptive_Resource_Monitor/blob/main/docs/screenshots/about-and-application-update.png).
