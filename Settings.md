@@ -9,7 +9,7 @@ Open **Settings** from the main window or tray. Both routes lead to the same ope
 | Hover Monitor | Hover delay (0–5,000 ms), dismissal delay (100–10,000 ms), width (300–1,800 px), height (210–1,200 px), graph columns (1–3), default history range and visible graphs. |
 | Monitoring | Local sampling interval, default remote sampling interval, local GPU, disk and interface selection. Empty device selections allow automatic selection. |
 | Remote Connections | Default timeout (2–30 s), retry behavior for new targets and access to profiles, credentials and SSH keys. Each remote profile can override applicable defaults. |
-| History | Persistent recording, retention (1–365 days), maximum database size (16–4,096 MiB), database location and **Clear recorded history…**. |
+| History | Persistent recording, retention (1–365 days), maximum database size (16–4,096 MiB), database location and **Clear recorded history...**. |
 | Diagnostics | DEBUG, INFO, WARNING or ERROR logging and selectable status text. |
 
 When changing interface selection, select one layer of each bridge or VPN path. When investigating history, inspect its location and retention before considering any deletion.
