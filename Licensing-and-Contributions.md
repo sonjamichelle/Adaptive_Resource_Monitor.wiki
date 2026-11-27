@@ -5,4 +5,4 @@ The Windows client is distributed under DC-ANCSA v1.0. This section covers the g
 - [Software License](./Software-License)
 - [Third-Party Licenses](./Third-Party-Licenses)
 - [How to Contribute](./How-to-Contribute)
-- [Derivative Distribution Permission](./Derivative-Distribution-Permission)
+- [Derivative Distribution Permission](./Derivative-Distribution-Permission) · [Register Derivative](https://www.designcreations.us/software/register-derivative.php?product=adaptive-resource-monitor)

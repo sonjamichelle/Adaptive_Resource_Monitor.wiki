@@ -4,7 +4,7 @@ Search existing issues first. Use **Documentation Issue** for unclear instructio
 
 Base the patch on the current branch. Include a concise explanation, tests performed and an issue reference such as `Refs #123`. Retain existing notices and credit. Submit your proposal directly via the [Design Creations contact form](https://www.designcreations.us/contact/index.php) or coordinate with a maintainer after issue triage.
 
-Private modification and direct contribution are described in [LICENSE.md](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/src/branch/main/LICENSE.md). Public distribution of a modified fork falls under [Derivative Distribution Permission](./Derivative-Distribution-Permission). [Repository contribution guide](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/src/branch/main/CONTRIBUTING.md)
+Private modification and direct contribution are described in [LICENSE.md](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/src/branch/main/LICENSE.md). See [Derivative Distribution Permission](./Derivative-Distribution-Permission) and use [Register Derivative](https://www.designcreations.us/software/register-derivative.php?product=adaptive-resource-monitor) for formal permission to distribute a modified fork publicly. [Repository contribution guide](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/src/branch/main/CONTRIBUTING.md)
 
 ---
 

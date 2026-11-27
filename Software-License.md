@@ -7,7 +7,7 @@ ARM is source-available under the **Design Creations Attribution-NonCommercial-S
 - Public distribution of derivatives requires prior affirmative written permission. Commercial use also requires prior written permission.
 - Authorized non-commercial derivatives are ordinarily governed by the same license and corresponding source requirements, unless separately agreed in writing. A derivative maintainer provides support for their own distribution.
 
-Open **About → View License** to read the bundled terms offline. Contact the licensor through [Derivative Distribution Permission](./Derivative-Distribution-Permission) for requests.
+Open **About → View License** to read the bundled terms offline. Use [Register Derivative](https://www.designcreations.us/software/register-derivative.php?product=adaptive-resource-monitor) for formal requests. See [Derivative Distribution Permission](./Derivative-Distribution-Permission) for the process.
 
 ![Offline viewer showing the complete Design Creations license in About](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/raw/branch/main/docs/screenshots/offline-license-viewer.png)
 

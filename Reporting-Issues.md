@@ -19,7 +19,7 @@ Choose **Report Issue** on About or directly below **Check for Updates** in the 
 | Performance Issue | Measured resource use or responsiveness. |
 | Documentation Issue | Missing or inaccurate instructions. |
 | General Support | Help with an official release. |
-| Derivative Distribution Request | A public, non-confidential inquiry. |
+| Derivative Distribution Inquiry | Optional public, non-confidential questions. Use [Register Derivative](https://www.designcreations.us/software/register-derivative.php?product=adaptive-resource-monitor) for formal requests and confidential details. |
 | Security Reporting Instructions | A private report via [the security procedure](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/src/branch/main/SECURITY.md#report-a-security-issue). |
 
 ![Current About page with Report Issue and Application Details](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/raw/branch/main/docs/screenshots/wiki-about-v0.8.6.4.png)
