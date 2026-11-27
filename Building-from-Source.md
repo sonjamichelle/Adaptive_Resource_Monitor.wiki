@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) / Building from Source
+[Home](./Home) / [Developer Documentation](./Developer-Documentation) / Building from Source
 
 Use native Windows x64 with Python 3.12 and Inno Setup 7. From the repository root with the development environment created:
 
@@ -14,4 +14,4 @@ Use the actual local ISCC.exe path. The build script freezes the payload, embeds
 
 ---
 
-[Previous · Development Environment](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Environment) · [Next · Automated Testing](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Automated-Testing)
+[Previous · Development Environment](./Development-Environment) · [Next · Automated Testing](./Automated-Testing)

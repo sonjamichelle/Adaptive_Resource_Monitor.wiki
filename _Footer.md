@@ -2,4 +2,4 @@
 
 Original application developed by **Sonja M Thomas**, SLT Design Creations, LLC. Copyright 2010-2026 SLT Design Creations, LLC. [Design Creations](https://www.designcreations.us/)
 
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) · [Page index](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Wiki-Index) · [Releases](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/releases) · [Report an issue](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/issues)
+[Home](./Home) · [Page index](./Wiki-Index) · [Releases](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/releases) · [Report an issue](https://github.com/sonjamichelle/Adaptive_Resource_Monitor/issues)

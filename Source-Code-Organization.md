@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) / Source Code Organization
+[Home](./Home) / [Developer Documentation](./Developer-Documentation) / Source Code Organization
 
 | Path | Role |
 | --- | --- |
@@ -17,4 +17,4 @@
 
 ---
 
-[Previous · Technology Stack](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Technology-Stack) · [Next · Development Environment](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Environment)
+[Previous · Technology Stack](./Technology-Stack) · [Next · Development Environment](./Development-Environment)

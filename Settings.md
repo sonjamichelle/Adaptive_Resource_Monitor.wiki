@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) / Settings
+[Home](./Home) / [User Manual](./User-Manual) / Settings
 
 Open **Settings** from the main window or tray. Both routes lead to the same open draft. **Save** applies and persists changes. **Cancel** discards that draft. Switching between Settings and another main tab preserves pending edits.
 
@@ -20,4 +20,4 @@ When changing interface selection, select one layer of each bridge or VPN path. 
 
 ---
 
-[Previous · Expanded Resource Monitor](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Expanded-Resource-Monitor) · [Next · About](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/About)
+[Previous · Expanded Resource Monitor](./Expanded-Resource-Monitor) · [Next · About](./About)

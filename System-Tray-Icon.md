@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) / System Tray Icon
+[Home](./Home) / [User Manual](./User-Manual) / System Tray Icon
 
 A dynamic icon draws recent history from the selected machine. Change it under **Settings → Tray Icon → Tray icon machine**. The display selection in either monitor stays independent of this setting. Enable **Separate machine icons** for eligible targets and use their **Include in separate tray icons** option to control which get an additional icon.
 
@@ -16,4 +16,4 @@ If the icon is hidden, open the Windows overflow menu or enable ARM under **Sett
 
 ---
 
-[Next · System Tray Context Menu](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/System-Tray-Context-Menu)
+[Next · System Tray Context Menu](./System-Tray-Context-Menu)

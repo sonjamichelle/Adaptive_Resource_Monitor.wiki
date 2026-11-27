@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) / Optional Monitoring Gateway
+[Home](./Home) / [Development Roadmap](./Development-Roadmap) / Optional Monitoring Gateway
 
 **Planned and optional.** A separately deployed gateway would maintain explicitly configured SSH and agent connections, independent histories and bounded optional retention. It would expose a read-only authenticated interface to authorized desktop, mobile and embedded displays.
 
@@ -8,4 +8,4 @@ The design calls for per-machine authorization, limited connection and request r
 
 ---
 
-[Previous · iOS and iPadOS Application](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/iOS-and-iPadOS-Application) · [Next · Dedicated Hardware Monitoring Displays](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Dedicated-Hardware-Monitoring-Displays)
+[Previous · iOS and iPadOS Application](./iOS-and-iPadOS-Application) · [Next · Dedicated Hardware Monitoring Displays](./Dedicated-Hardware-Monitoring-Displays)

@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Licensing and Contributions](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Licensing-and-Contributions) / Derivative Distribution Permission
+[Home](./Home) / [Licensing and Contributions](./Licensing-and-Contributions) / Derivative Distribution Permission
 
 The authoritative [license](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/src/branch/main/LICENSE.md) describes private non-commercial changes and the approvals needed to distribute a derivative or use ARM commercially. Before public distribution, obtain written approval from the licensor. A report or request is the start of the discussion.
 
@@ -8,4 +8,4 @@ Retain the original credits and distinguish modified builds from official ARM re
 
 ---
 
-[Previous · How to Contribute](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/How-to-Contribute)
+[Previous · How to Contribute](./How-to-Contribute)

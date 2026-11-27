@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Resource Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Resource-Monitoring) / Resource History
+[Home](./Home) / [Resource Monitoring](./Resource-Monitoring) / Resource History
 
 Live history stays in bounded in-memory series for each machine and resource. A history selector changes the time window you see; the sampling interval controls how often new data arrives. The expanded view offers longer intervals than the small displays.
 
@@ -16,4 +16,4 @@ Leave recording off if you only need a live session. Closing the expanded window
 
 ---
 
-[Previous · Network Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Network-Monitoring)
+[Previous · Network Monitoring](./Network-Monitoring)

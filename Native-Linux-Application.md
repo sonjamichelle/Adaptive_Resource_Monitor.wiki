@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) / Native Linux Application
+[Home](./Home) / [Development Roadmap](./Development-Roadmap) / Native Linux Application
 
 **Planned.** Build a native Linux desktop client around Qt, with local Linux telemetry and the familiar tray and independent machine views. Start with KDE Plasma, assess GNOME separately and test X11 and Wayland behavior. Where native hover is unavailable, plan a documented accessible popup path.
 
@@ -8,4 +8,4 @@ The roadmap starts with Debian packaging, XDG locations and platform secret stor
 
 ---
 
-[Next · Windows Monitoring Agent](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Windows-Monitoring-Agent)
+[Next · Windows Monitoring Agent](./Windows-Monitoring-Agent)

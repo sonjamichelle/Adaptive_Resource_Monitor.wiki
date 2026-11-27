@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) / System Tray Context Menu
+[Home](./Home) / [User Manual](./User-Manual) / System Tray Context Menu
 
 Right-click the ARM icon. The heading shows the product name and current version. An update action may appear beneath it when a verified release is available or ready.
 
@@ -21,4 +21,4 @@ Right-click the ARM icon. The heading shows the product name and current version
 
 ---
 
-[Previous · System Tray Icon](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/System-Tray-Icon) · [Next · Hover Monitor](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Hover-Monitor)
+[Previous · System Tray Icon](./System-Tray-Icon) · [Next · Hover Monitor](./Hover-Monitor)

@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) / Machine Selection
+[Home](./Home) / [User Manual](./User-Manual) / Machine Selection
 
 Open the machine dropdown and check the systems you want to see. The selection applies to the hover monitor, expanded monitor and **Monitor Machine** tray submenu. The dropdown remains open while you check machines. Click outside it or press **Escape** to close it.
 
@@ -9,4 +9,4 @@ Open the machine dropdown and check the systems you want to see. The selection a
 
 ---
 
-[Previous · Hover Monitor](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Hover-Monitor) · [Next · Machine Ordering](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Machine-Ordering)
+[Previous · Hover Monitor](./Hover-Monitor) · [Next · Machine Ordering](./Machine-Ordering)

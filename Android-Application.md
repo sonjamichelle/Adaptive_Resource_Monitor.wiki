@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) / Android Application
+[Home](./Home) / [Development Roadmap](./Development-Roadmap) / Android Application
 
 **Planned.** The native companion would display independent resource dashboards on phones and tablets. The gateway can keep collecting while the app is suspended. Foreground live views and background behavior should meet Android notification and power policies.
 
@@ -8,4 +8,4 @@ Plan secure authenticated access and Android-backed credential storage, with rec
 
 ---
 
-[Previous · Native macOS Application](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Native-macOS-Application) · [Next · iOS and iPadOS Application](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/iOS-and-iPadOS-Application)
+[Previous · Native macOS Application](./Native-macOS-Application) · [Next · iOS and iPadOS Application](./iOS-and-iPadOS-Application)

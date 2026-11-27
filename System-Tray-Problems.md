@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) / System Tray Problems
+[Home](./Home) / [Support and Troubleshooting](./Support-and-Troubleshooting) / System Tray Problems
 
 | Symptom | Safe check and corrective action |
 | --- | --- |
@@ -8,8 +8,8 @@
 | Popup remains open | Look for **Unpin**. Move the pointer away after unpinning and allow the dismissal delay. |
 | Wrong machine in icon | Check **Tray icon machine** and whether you are looking at a separate target icon. The monitor's machine checkboxes are independent. |
 
-If you can reproduce the problem outside the overflow with normal delays, report the Windows build, tray mode and what menu entries work. See [System Tray Icon](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/System-Tray-Icon).
+If you can reproduce the problem outside the overflow with normal delays, report the Windows build, tray mode and what menu entries work. See [System Tray Icon](./System-Tray-Icon).
 
 ---
 
-[Previous · General Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/General-Troubleshooting) · [Next · Remote Connection Problems](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Remote-Connection-Problems)
+[Previous · General Troubleshooting](./General-Troubleshooting) · [Next · Remote Connection Problems](./Remote-Connection-Problems)

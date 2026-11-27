@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) / Release Process
+[Home](./Home) / [Developer Documentation](./Developer-Documentation) / Release Process
 
 | Stage | What it establishes |
 | --- | --- |
@@ -21,4 +21,4 @@ A source reference can remain open while acceptance is pending. [Release workflo
 
 ---
 
-[Previous · Jenkins and CI-CD](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Jenkins-and-CI-CD) · [Next · Wiki Maintenance](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Wiki-Maintenance)
+[Previous · Jenkins and CI-CD](./Jenkins-and-CI-CD) · [Next · Wiki Maintenance](./Wiki-Maintenance)

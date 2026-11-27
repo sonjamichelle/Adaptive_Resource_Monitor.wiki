@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / Glossary
+[Home](./Home) / Glossary
 
 | Term | Meaning |
 | --- | --- |
@@ -25,4 +25,4 @@
 | Rollback | Restoring the previous app files after a failed update. |
 | Service availability | Reachability or successful response among observed checks, which can differ from machine or service uptime. |
 
-See [Resource Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Resource-Monitoring), [Release Channels](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Release-Channels) and [Package Authenticity](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Package-Authenticity) for context.
+See [Resource Monitoring](./Resource-Monitoring), [Release Channels](./Release-Channels) and [Package Authenticity](./Package-Authenticity) for context.

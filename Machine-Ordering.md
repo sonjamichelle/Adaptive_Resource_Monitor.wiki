@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) / Machine Ordering
+[Home](./Home) / [User Manual](./User-Manual) / Machine Ordering
 
 Drag an enabled machine card by its header or graph area in the multi-machine hover or expanded view. Drop at the insertion line. You can also rearrange rows in **Manage Remote Targets**. Use the card surface clear of buttons and other controls.
 
@@ -8,4 +8,4 @@ ARM saves the order on a completed drop, without waiting for application exit. T
 
 ---
 
-[Previous · Machine Selection](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Machine-Selection) · [Next · Expanded Resource Monitor](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Expanded-Resource-Monitor)
+[Previous · Machine Selection](./Machine-Selection) · [Next · Expanded Resource Monitor](./Expanded-Resource-Monitor)

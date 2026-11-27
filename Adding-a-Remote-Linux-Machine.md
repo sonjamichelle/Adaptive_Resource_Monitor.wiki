@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Remote Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Remote-Monitoring) / Adding a Remote Linux Machine
+[Home](./Home) / [Remote Monitoring](./Remote-Monitoring) / Adding a Remote Linux Machine
 
 1. Open **Remote Targets → Manage Remote Targets** from the tray, then choose **Add**.
 2. Set a display name such as **Lab Linux**. Enter your authorized host and port. A documentation example is `linux.example.test`, port `22`, account `monitor`.
@@ -10,8 +10,8 @@
 ![Remote target editor with a generic host, SSH username, and authentication controls](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/raw/branch/main/docs/screenshots/add-linux-machine.png)
 ![Manage Remote Targets dialog with generic example profiles and testing and trust actions](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/raw/branch/main/docs/screenshots/manage-remote-targets.png)
 
-See [SSH Configuration](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/SSH-Configuration) for prerequisites and [Connection Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Connection-Troubleshooting) for failures.
+See [SSH Configuration](./SSH-Configuration) for prerequisites and [Connection Troubleshooting](./Connection-Troubleshooting) for failures.
 
 ---
 
-[Next · SSH Configuration](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/SSH-Configuration)
+[Next · SSH Configuration](./SSH-Configuration)

@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) / Native macOS Application
+[Home](./Home) / [Development Roadmap](./Development-Roadmap) / Native macOS Application
 
 **Planned.** An Apple silicon-first desktop application would use native macOS telemetry, a menu-bar integration and independent machine graphs. Use Qt where practical and native platform integration where needed. Evaluate Intel support separately.
 
@@ -8,4 +8,4 @@ Use Keychain for credentials and model unified memory accurately. Read-only SSH 
 
 ---
 
-[Previous · Windows Monitoring Agent](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Windows-Monitoring-Agent) · [Next · Android Application](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Android-Application)
+[Previous · Windows Monitoring Agent](./Windows-Monitoring-Agent) · [Next · Android Application](./Android-Application)

@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) / System Updates Available
+[Home](./Home) / [Development Roadmap](./Development-Roadmap) / System Updates Available
 
 **Planned.** This per-machine feature would report information the monitored OS already exposes. It is distinct from the signed ARM application updater.
 
@@ -10,4 +10,4 @@ The feature uses only supported read-only status or cached OS metadata. ARM woul
 
 ---
 
-[Previous · Server and Service Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Server-and-Service-Monitoring)
+[Previous · Server and Service Monitoring](./Server-and-Service-Monitoring)

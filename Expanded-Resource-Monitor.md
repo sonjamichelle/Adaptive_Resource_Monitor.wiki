@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) / Expanded Resource Monitor
+[Home](./Home) / [User Manual](./User-Manual) / Expanded Resource Monitor
 
 Open **Details** from hover or choose **Open Resource Monitor** from the tray. The top tabs are **Resource Monitor**, **Settings** and **About**. The monitor keeps the shared machine selection and offers longer history ranges. For one machine, select an available processor, GPU, disk or interface when you need a per-device view.
 
@@ -9,4 +9,4 @@ The detailed measurements table shows **Metric**, **Current**, **Minimum**, **Ma
 
 ---
 
-[Previous · Machine Ordering](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Machine-Ordering) · [Next · Settings](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Settings)
+[Previous · Machine Ordering](./Machine-Ordering) · [Next · Settings](./Settings)

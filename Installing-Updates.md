@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Application Updates](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Application-Updates) / Installing Updates
+[Home](./Home) / [Application Updates](./Application-Updates) / Installing Updates
 
 1. Check for and download the update in About. Confirm the verified target version and review the signed release notes.
 2. Choose **Install Update** and approve the confirmation. If the license changed, ARM retrieves the matching source-license text, checks its signed hash and requests acceptance before shutting down.
@@ -8,8 +8,8 @@
 
 ![Maintenance launcher checking a verified package before installation during the previous Beta upgrade](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/raw/branch/main/docs/screenshots/installation-progress-v0.8.4.4.png)
 
-See [Recovery and Rollback](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Recovery-and-Rollback) if the process reports a failure or an interruption.
+See [Recovery and Rollback](./Recovery-and-Rollback) if the process reports a failure or an interruption.
 
 ---
 
-[Previous · Downloading Updates](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Downloading-Updates) · [Next · Install Later](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Install-Later)
+[Previous · Downloading Updates](./Downloading-Updates) · [Next · Install Later](./Install-Later)

@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) / Known Limitations
+[Home](./Home) / [Support and Troubleshooting](./Support-and-Troubleshooting) / Known Limitations
 
 | Area | Present boundary |
 | --- | --- |
@@ -10,8 +10,8 @@
 | Package signing | Update authenticity uses signed manifests and SHA-256. The current Windows packages do not use Authenticode. |
 | Maturity | The public Windows release is Beta. Check its release notes for the exact shipped scope. |
 
-Refer to [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) for status and dependencies. Report unexpected behavior in a supported configuration through [Reporting Issues](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Reporting-Issues).
+Refer to [Development Roadmap](./Development-Roadmap) for status and dependencies. Report unexpected behavior in a supported configuration through [Reporting Issues](./Reporting-Issues).
 
 ---
 
-[Previous · Diagnostic Logs](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Diagnostic-Logs) · [Next · Reporting Issues](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Reporting-Issues)
+[Previous · Diagnostic Logs](./Diagnostic-Logs) · [Next · Reporting Issues](./Reporting-Issues)

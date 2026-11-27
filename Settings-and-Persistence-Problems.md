@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) / Settings and Persistence Problems
+[Home](./Home) / [Support and Troubleshooting](./Support-and-Troubleshooting) / Settings and Persistence Problems
 
 Settings edits are shared between the tray entry and main tab. Choose **Save** to apply a general settings draft. **Cancel** discards it. Machine visibility and ordering use separate immediate saves.
 
@@ -8,4 +8,4 @@ For missing retained history, confirm recording was enabled, the path is accessi
 
 ---
 
-[Previous · Update Problems](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Update-Problems) · [Next · Performance Problems](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Performance-Problems)
+[Previous · Update Problems](./Update-Problems) · [Next · Performance Problems](./Performance-Problems)

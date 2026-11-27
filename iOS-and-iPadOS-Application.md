@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) / iOS and iPadOS Application
+[Home](./Home) / [Development Roadmap](./Development-Roadmap) / iOS and iPadOS Application
 
 **Conditional feasibility.** Evaluate a native companion with read-only dashboards, machine selection, independent histories and secure gateway access. Device watchdog and background policies make continuous collection a gateway responsibility. Keychain and supported public APIs are the intended boundaries.
 
@@ -8,4 +8,4 @@ A decision depends on developer resources, Mac/Xcode access, real-device testing
 
 ---
 
-[Previous · Android Application](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Android-Application) · [Next · Optional Monitoring Gateway](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Optional-Monitoring-Gateway)
+[Previous · Android Application](./Android-Application) · [Next · Optional Monitoring Gateway](./Optional-Monitoring-Gateway)

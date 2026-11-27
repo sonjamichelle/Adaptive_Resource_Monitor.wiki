@@ -6,7 +6,7 @@ Adaptive Resource Monitor (ARM) is a lightweight, source-available monitoring ap
 
 **Current public release · v0.8.6.4_beta · Beta**
 
-[Download Windows installer or portable ZIP](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/releases/tag/v0.8.6.4_beta) · [Quick Start](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Quick-Start) · [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) · [Reporting Issues](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Reporting-Issues)
+[Download Windows installer or portable ZIP](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/releases/tag/v0.8.6.4_beta) · [Quick Start](./Quick-Start) · [User Manual](./User-Manual) · [Reporting Issues](./Reporting-Issues)
 
 ![All Systems in v0.8.6.4_beta with local Windows and live Linux SSH telemetry, plus one disconnected demonstration target](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/raw/branch/main/docs/screenshots/wiki-all-systems-v0.8.6.4.png)
 
@@ -14,17 +14,19 @@ Adaptive Resource Monitor (ARM) is a lightweight, source-available monitoring ap
 
 ## Find your topic
 
-- [Getting Started](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Getting-Started) — Install or run the portable ZIP and open your first graph.
-- [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) — Tray, hover, expanded view, machine controls, Settings and About.
-- [Resource Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Resource-Monitoring) — Definitions for CPU, GPU, RAM, VRAM, disk, network and history.
-- [Remote Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Remote-Monitoring) — Add Linux targets and verify SSH trust.
-- [Application Updates](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Application-Updates) — Check, verify, install and recover application updates.
-- [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) — Solve common problems and report issues safely.
-- [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) — Architecture, source, testing, build and release workflow.
-- [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) — Planned and conditional capabilities, milestones and issues.
-- [Licensing and Contributions](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Licensing-and-Contributions) — License terms, notices and contribution guidance.
-- [Software License](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Software-License) · [Glossary](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Glossary) · [Complete page index](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Wiki-Index)
+- [Getting Started](./Getting-Started) — Install or run the portable ZIP and open your first graph.
+- [User Manual](./User-Manual) — Tray, hover, expanded view, machine controls, Settings and About.
+- [Resource Monitoring](./Resource-Monitoring) — Definitions for CPU, GPU, RAM, VRAM, disk, network and history.
+- [Remote Monitoring](./Remote-Monitoring) — Add Linux targets and verify SSH trust.
+- [Application Updates](./Application-Updates) — Check, verify, install and recover application updates.
+- [Support and Troubleshooting](./Support-and-Troubleshooting) — Solve common problems and report issues safely.
+- [Developer Documentation](./Developer-Documentation) — Architecture, source, testing, build and release workflow.
+- [Development Roadmap](./Development-Roadmap) — Planned and conditional capabilities, milestones and issues.
+- [Licensing and Contributions](./Licensing-and-Contributions) — License terms, notices and contribution guidance.
+- [Software License](./Software-License) · [Glossary](./Glossary) · [Complete page index](./Wiki-Index)
 
-[Public issue tracker](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/issues) · [Public releases](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/releases) · [Project repository](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor)
+[GitHub issues](https://github.com/sonjamichelle/Adaptive_Resource_Monitor/issues) · [Public releases](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/releases) · [GitHub public project](https://github.com/sonjamichelle/Adaptive_Resource_Monitor) · [Gitea development repository](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor)
 
-The Windows desktop client and Linux SSH collection are available now. [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) identifies planned and conditional platforms and features.
+The Windows desktop client and Linux SSH collection are available now. [Development Roadmap](./Development-Roadmap) identifies planned and conditional platforms and features.
+
+GitHub is the public point of entry for issues, contributions and mirrored downloads. Development, signing and update publication continue in Gitea. [Downloads on GitHub](https://github.com/sonjamichelle/Adaptive_Resource_Monitor/releases) · [Authoritative Gitea releases](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/releases)
