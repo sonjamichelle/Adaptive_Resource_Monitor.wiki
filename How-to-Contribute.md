@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Licensing and Contributions](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Licensing-and-Contributions) › How to Contribute
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Licensing and Contributions](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Licensing-and-Contributions) / How to Contribute
 
 Search existing issues first. Use **Documentation Issue** for unclear instructions, **Feature Request** for proposed work and a fitting bug form for reproducible defects. For an improvement or bug fix, discuss scope and acceptance in the original project before sending a patch.
 

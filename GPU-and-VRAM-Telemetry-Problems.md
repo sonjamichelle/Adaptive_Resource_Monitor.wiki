@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) › GPU and VRAM Telemetry Problems
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) / GPU and VRAM Telemetry Problems
 
 A GPU can report utilization while its dedicated memory, temperature, clocks or power remain unavailable. An integrated adapter may rely on shared system memory. A headless Linux system may lack driver interfaces exposed to the SSH account.
 

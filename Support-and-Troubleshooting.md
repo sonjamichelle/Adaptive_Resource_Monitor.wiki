@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › Support and Troubleshooting
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / Support and Troubleshooting
 
 Start with the symptom that matches your case. Keep originals of any logs or screenshots for your own reference, and sanitize copies for the tracker. Published reports can be read anonymously.
 

@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Getting Started](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Getting-Started) › Quick Start
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Getting Started](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Getting-Started) / Quick Start
 
 1. Install or extract ARM, then launch it.
 2. Find the graph icon by the Windows clock. Use the overflow arrow if needed.

@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) › Settings
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) / Settings
 
 Open **Settings** from the main window or tray. Both routes lead to the same open draft. **Save** applies and persists changes. **Cancel** discards that draft. Switching between Settings and another main tab preserves pending edits.
 

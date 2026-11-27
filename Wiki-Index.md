@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › Wiki Index
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / Wiki Index
 
 Browse every page by section. This inventory also serves as a useful fallback when the native sidebar is collapsed on a narrow screen.
 

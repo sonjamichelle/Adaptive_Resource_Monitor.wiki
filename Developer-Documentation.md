@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › Developer Documentation
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / Developer Documentation
 
 The published desktop client uses native Windows telemetry, a Qt interface, and a separate update launcher. Start with the architecture and environment before building or running native checks. The version and release process identify which tested source produced each public artifact.
 

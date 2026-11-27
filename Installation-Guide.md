@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Getting Started](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Getting-Started) › Installation Guide
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Getting Started](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Getting-Started) / Installation Guide
 
 1. Open [the public release](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/releases/tag/v0.8.6.4_beta). Download the Windows x64 installer and SHA256SUMS.txt.
 2. In the download folder, run `Get-FileHash -Algorithm SHA256 .\AdaptiveResourceMonitor-*-windows-x64-setup.exe` in PowerShell. Compare the result and filename with the release checksum list. See [Package Authenticity](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Package-Authenticity) for signed-manifest verification.

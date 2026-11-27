@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Application Updates](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Application-Updates) › Package Authenticity
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Application Updates](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Application-Updates) / Package Authenticity
 
 The release page provides `SHA256SUMS.txt`, a signed update manifest and a verification key. A manual SHA-256 comparison detects changes relative to the published checksum. For the built-in updater, Ed25519 authenticates the manifest with the public key pinned inside ARM. The signed metadata binds the version, app identity, architecture, package kind, filenames, sizes and hashes to a release.
 

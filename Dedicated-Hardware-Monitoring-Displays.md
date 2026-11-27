@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) › Dedicated Hardware Monitoring Displays
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) / Dedicated Hardware Monitoring Displays
 
 **Planned, with the embedded option conditional.** Prototype an always-on Raspberry Pi dashboard on a dedicated HDMI, DSI or supported touchscreen display. Show selected machines, independent histories, uptime and current state without taking space on the main workstation.
 

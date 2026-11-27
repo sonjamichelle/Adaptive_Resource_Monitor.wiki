@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) › Reporting Issues
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) / Reporting Issues
 
 Choose **Report Issue** on About or directly below **Check for Updates** in the tray menu. Both open the [public issue index](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/issues). Browse existing reports anonymously; sign in to create an issue or comment.
 

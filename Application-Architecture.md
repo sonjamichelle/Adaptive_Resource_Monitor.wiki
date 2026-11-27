@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) › Application Architecture
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) / Application Architecture
 
 ARM keeps GUI rendering on one Qt event loop. Each local provider or remote target has a supervised worker with its own sampling schedule and counter baseline. Workers send timestamped observations to the GUI-owned model through queued signals. A separate history worker handles optional SQLite operations.
 

@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › Licensing and Contributions
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / Licensing and Contributions
 
 The Windows client is distributed under DC-ANCSA v1.0. This section covers the governing license, upstream runtime notices, contribution workflow and the process for requesting written permission to distribute a derivative.
 

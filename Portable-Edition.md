@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Getting Started](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Getting-Started) › Portable Edition
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Getting Started](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Getting-Started) / Portable Edition
 
 Choose the Windows x64 ZIP on the [public release](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/releases/tag/v0.8.6.4_beta) and compare its SHA-256 against the published list. Extract the entire archive to a folder you own, then run `AdaptiveResourceMonitor.exe` in that folder. Keep the other files and subfolders beside it. Launching from inside the ZIP can leave required runtime files unavailable.
 

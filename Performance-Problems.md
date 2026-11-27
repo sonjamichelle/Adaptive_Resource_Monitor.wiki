@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) › Performance Problems
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) / Performance Problems
 
 Separate the cost of sampling, rendering and recording when narrowing down a problem. In Task Manager, note the ARM process CPU and working set for a consistent interval. Compare tray-only with the popup or expanded monitor open. Record target count, sampling rates, visible cards, tray mode and history recording.
 

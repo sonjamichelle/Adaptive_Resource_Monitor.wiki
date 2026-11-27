@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) › Installation Problems
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) / Installation Problems
 
 Verify that the package is for Windows x64 and check its SHA-256. Setup enforces a Windows build floor and needs a usable installation location and room for its files. If ARM is running, use the tray Exit action and then retry a manually launched Setup. For portable use, extract the whole ZIP before launching.
 

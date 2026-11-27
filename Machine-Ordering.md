@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) › Machine Ordering
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) / Machine Ordering
 
 Drag an enabled machine card by its header or graph area in the multi-machine hover or expanded view. Drop at the insertion line. You can also rearrange rows in **Manage Remote Targets**. Use the card surface clear of buttons and other controls.
 

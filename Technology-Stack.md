@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) › Technology Stack
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) / Technology Stack
 
 The desktop client uses CPython 3.12 and PySide6/Qt 6.11.2. Qt provides the interface and drawing. Windows providers combine psutil, native configuration and counter interfaces, DXGI/WDDM and optional NVIDIA NVML. Paramiko runs the Linux read-only probe over SSH, with DRM and optional vendor data on the target.
 

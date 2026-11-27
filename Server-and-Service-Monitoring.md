@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) › Server and Service Monitoring
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Development Roadmap](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Development-Roadmap) / Server and Service Monitoring
 
 **Planned.** The roadmap adds optional read-only availability checks for explicitly configured services. Examples include Apache, Nginx, IIS, Jenkins, Gitea, SSH, databases, media services and a configured HTTP, HTTPS or TCP endpoint. A running service and a reachable endpoint can disagree.
 

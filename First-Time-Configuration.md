@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Getting Started](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Getting-Started) › First-Time Configuration
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Getting Started](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Getting-Started) / First-Time Configuration
 
 Start with the default local-only display. In **Settings → Monitoring**, choose a local sampling interval based on how quickly measurements should change. In **Tray Icon**, adjust refresh separately and choose visible resources, history range and colors. Short refresh times update the drawing more often. Short sampling times ask providers for more observations.
 

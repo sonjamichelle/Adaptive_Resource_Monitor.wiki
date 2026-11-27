@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Resource Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Resource-Monitoring) › CPU Monitoring
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Resource Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Resource-Monitoring) / CPU Monitoring
 
 CPU shows utilization over the sampling interval. The overall line answers how busy the machine was over that interval. In the expanded monitor, select an identified logical processor or CPU device to inspect available individual readings and reported frequency. CPU topology can differ between physical cores and logical processors.
 

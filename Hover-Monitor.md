@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) › Hover Monitor
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) / Hover Monitor
 
 Hover over a live tray icon to see recent readings. The popup normally closes after the cursor leaves the icon and popup, with the configured dismissal delay. **Pin** keeps it open until **Unpin**. Clicking the icon can open the popup, while the popup's button changes its pin state. **Details** opens the expanded view.
 

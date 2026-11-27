@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Application Updates](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Application-Updates) › Recovery and Rollback
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Application Updates](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Application-Updates) / Recovery and Rollback
 
 The maintenance launcher journals its work and holds the previous app files until a new process confirms readiness. If replacement or restart fails, it can restore the previous application files and installer registration. An interrupted update can recover through the independently staged per-user Windows startup action.
 

@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Resource Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Resource-Monitoring) › Storage I/O Monitoring
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Resource Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Resource-Monitoring) / Storage I/O Monitoring
 
 Disk I/O depicts the movement of bytes per second. The disk display can show combined throughput, reads or writes. Use the expanded monitor to select a disk and view the measured breakdown. The **Disks** filter under Monitoring controls local devices used in totals. Remote profiles provide their own device selections.
 

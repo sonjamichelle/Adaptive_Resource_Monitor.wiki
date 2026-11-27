@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) › Diagnostic Logs
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) / Diagnostic Logs
 
 Open **Settings → Diagnostics** for selectable status information and logging level. The application writes `arm.log` under `%LOCALAPPDATA%\Adaptive Resource Monitor` and rotates files there. Choose DEBUG temporarily if a maintainer requests more detail. Return to the usual level afterward.
 

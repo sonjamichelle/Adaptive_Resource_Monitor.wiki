@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) › Wiki Maintenance
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) / Wiki Maintenance
 
 1. Verify the newest public release, release classification and anonymous downloads. Update the Home release line and exact links when publication completes.
 2. Review the changed controls and workflows against the source and release notes. Replace or label screenshots when the shown interface differs. Use privacy-reviewed real captures.

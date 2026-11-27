@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › Application Updates
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / Application Updates
 
 Use About to check, download or install an eligible verified ARM release. The built-in updater selects the correct distribution and verifies the signed manifest and package bytes before installation. Startup and periodic checks are optional.
 

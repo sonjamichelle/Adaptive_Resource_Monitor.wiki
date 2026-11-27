@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Application Updates](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Application-Updates) › Update Notifications
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Application Updates](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Application-Updates) / Update Notifications
 
 A verified newer release appears as **Update Available** in the hover monitor and expanded window, and below the tray menu heading. When a verified download is ready, those surfaces can show **Update Ready to Install**. Use the action to open the update controls in About. About shows package details and verification state.
 

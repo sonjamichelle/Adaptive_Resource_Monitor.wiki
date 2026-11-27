@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) › Network Monitoring Problems
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Support and Troubleshooting](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Support-and-Troubleshooting) / Network Monitoring Problems
 
 If both traces remain flat, check the selected machine, interface and whether fresh samples arrive. Confirm that traffic is actually using the chosen adapter. A valid zero can be normal during an idle interval. A missing directional history may come from a reset or an older combined-only record.
 

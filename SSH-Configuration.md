@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Remote Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Remote-Monitoring) › SSH Configuration
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Remote Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Remote-Monitoring) / SSH Configuration
 
 The Linux host needs a reachable SSH server, an authorized account, Bash, procfs and readable sysfs. Configure the actual service port; ARM defaults to 22. Users can choose password or private-key authentication. Use a key readable by your Windows user and provide its passphrase when required. Root access is unnecessary for ordinary counters.
 

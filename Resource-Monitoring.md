@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › Resource Monitoring
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / Resource Monitoring
 
 ARM displays six independent resource categories for each monitored machine. Use the descriptions below to interpret values, device choices and gaps. In multi-machine mode, each machine keeps its own plots and timestamps.
 

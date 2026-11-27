@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) › Machine Selection
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [User Manual](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/User-Manual) / Machine Selection
 
 Open the machine dropdown and check the systems you want to see. The selection applies to the hover monitor, expanded monitor and **Monitor Machine** tray submenu. The dropdown remains open while you check machines. Click outside it or press **Escape** to close it.
 

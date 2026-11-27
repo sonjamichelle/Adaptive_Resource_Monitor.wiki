@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › User Manual
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / User Manual
 
 Use the notification-area graph for short checks and the expanded view for hardware details. The selection, order and settings are shared where applicable. Each icon has its own machine source.
 

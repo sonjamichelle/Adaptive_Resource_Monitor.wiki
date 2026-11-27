@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Getting Started](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Getting-Started) › System Requirements
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Getting Started](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Getting-Started) / System Requirements
 
 ARM currently ships as a native Windows x64 desktop application. Windows 11 x64 build 26300 is the verified desktop configuration in the published project documentation. Setup enforces Windows build 17763 or later. That installer check does not establish tested support for every Windows edition or build.
 

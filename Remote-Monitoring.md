@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › Remote Monitoring
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / Remote Monitoring
 
 The Windows desktop monitors authorized Linux targets over SSH without adding a full ARM installation to the remote machine. Confirm the account, service port and host fingerprint with the target administrator. Manage each profile's collection and trust separately.
 

@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Resource Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Resource-Monitoring) › VRAM Monitoring
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Resource Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Resource-Monitoring) / VRAM Monitoring
 
 Dedicated memory belongs to a GPU. When the provider exposes both capacity and used memory for an included adapter, ARM can compute dedicated utilization. Machine-level dedicated totals use measured adapters with both values. Select a specific GPU in the expanded view for its own capacity and use.
 

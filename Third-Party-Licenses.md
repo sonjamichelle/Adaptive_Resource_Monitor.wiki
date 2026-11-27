@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Licensing and Contributions](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Licensing-and-Contributions) › Third-Party Licenses
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Licensing and Contributions](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Licensing-and-Contributions) / Third-Party Licenses
 
 The packaged runtime includes CPython, Qt/PySide6, psutil, Paramiko and cryptographic dependencies, NVIDIA bindings, Tcl/Tk, and the PyInstaller bootloader. Individual components retain their upstream license terms. DC-ANCSA governs original ARM material.
 

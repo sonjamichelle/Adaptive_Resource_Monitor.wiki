@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › Development Roadmap
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / Development Roadmap
 
 [ROADMAP.md](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/src/branch/main/ROADMAP.md) governs future scope. Windows x64 Beta remains the shipped desktop product, with local Windows telemetry and remote Linux over SSH. Use the linked issues and milestones to follow work, dependencies and acceptance.
 

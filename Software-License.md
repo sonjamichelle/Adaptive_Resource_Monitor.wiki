@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Licensing and Contributions](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Licensing-and-Contributions) › Software License
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Licensing and Contributions](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Licensing-and-Contributions) / Software License
 
 ARM is source-available under the **Design Creations Attribution-NonCommercial-ShareAlike License v1.0 (DC-ANCSA v1.0)**. It is a custom license. The exact terms and authoritative attribution are in [LICENSE.md](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/src/branch/main/LICENSE.md).
 

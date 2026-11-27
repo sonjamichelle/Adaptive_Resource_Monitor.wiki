@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Application Updates](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Application-Updates) › Installing Updates
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Application Updates](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Application-Updates) / Installing Updates
 
 1. Check for and download the update in About. Confirm the verified target version and review the signed release notes.
 2. Choose **Install Update** and approve the confirmation. If the license changed, ARM retrieves the matching source-license text, checks its signed hash and requests acceptance before shutting down.

@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Remote Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Remote-Monitoring) › Connection Troubleshooting
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Remote Monitoring](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Remote-Monitoring) / Connection Troubleshooting
 
 1. In **Manage Remote Targets**, confirm the intended host, SSH port, Linux profile and user. Use **Test connection** and read the displayed result.
 2. For an authentication failure, confirm account access and the selected password or key. Replace a saved value through the profile editor if required.

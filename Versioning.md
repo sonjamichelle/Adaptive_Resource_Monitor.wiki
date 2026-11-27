@@ -1,4 +1,4 @@
-[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) › [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) › Versioning
+[Home](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Home) / [Developer Documentation](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/wiki/Developer-Documentation) / Versioning
 
 The authoritative source is [VERSION.md](https://phantom.zapto.org/gitea/sonja/Adaptive_Resource_Monitor/src/branch/main/VERSION.md). Versions follow `vMAJOR.FEATURE.MINOR.BUGFIX_TAG`. Independently maintain the cumulative counters: a feature advances FEATURE, a smaller refinement advances MINOR, and a corrective fix advances BUGFIX. Preserve the other counters. Apply MAJOR for an approved major revision.
 
